@@ -1,0 +1,53 @@
+/* Design System Tokens — faithfully matching reference asset-technology.co.uk */
+:root {
+  /* Brand Palette */
+  --color-navy: #0a3042;
+  --color-navy-deep: #04151e;
+  --color-blue: #184863;
+  --color-blue-card-a: #143142;
+  --color-blue-card-b: #254355;
+  --color-blue-border: #415d6e;
+  --color-green: #3e765d;
+  --color-green-dark: #254637;
+  --color-green-hero: rgba(54, 102, 81, 0.9);
+
+  /* Neutrals */
+  --color-white: #ffffff;
+  --color-cream: #fdf8e5;
+  --color-body-dark: #212026;
+  --color-excerpt: #3f3d49;
+  --color-text-muted: #545454;
+  --color-border-light: #acacac;
+  --color-border-subtle: #dcdcde;
+  --color-review-bg: #f6f6f6;
+  --color-black: #000000;
+  --color-heading-dark: #1a1a1a;
+
+  /* Translucent Glass Gradients */
+  --glass-light-gradient: linear-gradient(120deg, rgba(228, 228, 228, 0.68) 0%, rgba(255, 255, 255, 0.33) 80%);
+  --glass-light-btn-gradient: linear-gradient(118deg, rgba(228, 228, 228, 0.68) 45%, rgba(255, 255, 255, 0.33) 65%);
+  --glass-dark-gradient: linear-gradient(112deg, rgba(0, 0, 0, 0.61) 20%, rgba(255, 255, 255, 0.17) 100%);
+  --cta-navy-gradient: linear-gradient(118deg, #143142 45%, #254355 65%);
+  --header-btn-gradient: linear-gradient(115deg, #cbcbcb 0%, #ffffff 75%);
+  --header-btn-hover: linear-gradient(180deg, #3e765d 0%, #254637 100%);
+
+  /* Typography */
+  --font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Layout */
+  --container-max: 1280px;
+  --container-narrow: 1000px;
+  --container-news-header: 720px;
+
+  /* Radii */
+  --radius-card: 15px;
+  --radius-review: 12px;
+  --radius-btn-sm: 5px;
+  --radius-btn-md: 10px;
+  --radius-btn-lg: 15px;
+  --radius-pill: 70px;
+
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-base: 0.3s ease;
+}
