@@ -1,6 +1,5 @@
 import React, { useEffect, useState } from 'react';
 import { ChevronLeft, ChevronRight, CheckCircle2, Star } from 'lucide-react';
-import { testimonials } from '../data/siteData';
 import { siteConfig } from '../config/siteConfig';
 
 function GoogleGIcon() {
@@ -42,6 +41,7 @@ export function TestimonialsCarousel() {
     return () => window.removeEventListener('resize', updateCount);
   }, []);
 
+  const testimonials = siteConfig.testimonials;
   const total = testimonials.length;
 
   const handlePrev = () => {
@@ -176,6 +176,11 @@ export function TestimonialsCarousel() {
             <CheckCircle2 size={15} fill="#8a9196" stroke="#ffffff" />
             <span>{siteConfig.reviews.verifier}</span>
           </p>
+          {siteConfig.demoNotice?.enabled && siteConfig.reviews.isSampleData && (
+            <p className="demo-disclaimer-line">
+              {siteConfig.demoNotice.testimonialsDisclaimer}
+            </p>
+          )}
         </div>
       </div>
     </section>

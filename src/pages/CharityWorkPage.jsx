@@ -62,12 +62,12 @@ export function CharityWorkPage() {
           <div className="charity-stats-row">
             <div className="charity-stat">
               <Laptop size={28} />
-              <strong>60+</strong>
+              <strong>{siteConfig.stats.globalSuitesDonated}</strong>
               <span>Computers &amp; monitors shipped to equip 3 full IT suites</span>
             </div>
             <div className="charity-stat">
               <School size={28} />
-              <strong>1,200+</strong>
+              <strong>{siteConfig.stats.communityDonated}</strong>
               <span>Devices redirected to UK schools, trusts &amp; charities</span>
             </div>
             <div className="charity-stat">
@@ -76,6 +76,11 @@ export function CharityWorkPage() {
               <span>Certified data-wiped &amp; ready to learn straight out the box</span>
             </div>
           </div>
+          {siteConfig.demoNotice?.enabled && siteConfig.stats.isSampleData && (
+            <p className="demo-disclaimer-line demo-disclaimer-line--light" style={{ marginBottom: 20 }}>
+              {siteConfig.demoNotice.statsDisclaimer}
+            </p>
+          )}
 
           <div className="charity-story-grid">
             <article className="home-why-card charity-story-card">

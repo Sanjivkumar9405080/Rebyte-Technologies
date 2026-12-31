@@ -16,7 +16,7 @@ export function TeamPage() {
       <PageHero
         title={`Meet the ${siteConfig.companyName.split(' ')[0]} Team`}
         subtitle="A passionate group of I.T. and sustainability experts dedicated to providing secure, ethical and innovative managed services"
-        backgroundImage="/images/cta-office-bg.png"
+        backgroundImage="/images/news-press.jpg"
       />
 
       <section className="what-we-provide circuit-bg">

@@ -1,6 +1,5 @@
 import React from 'react';
 import { Star } from 'lucide-react';
-import { testimonials } from '../data/siteData';
 import { siteConfig } from '../config/siteConfig';
 import { PageHero } from '../components/shared/PageHero';
 import { TestimonialsCarousel } from '../components/TestimonialsCarousel';
@@ -29,7 +28,7 @@ export function TestimonialsPage() {
           </div>
 
           <div className="reviews-full-grid">
-            {testimonials.map((review) => (
+            {siteConfig.testimonials.map((review) => (
               <article key={review.id} className="review-card review-card--bordered">
                 <div className="review-card__top">
                   <div className="review-card__author">

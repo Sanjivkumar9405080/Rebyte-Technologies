@@ -188,13 +188,9 @@ export function Header({ onOpenEnquiry }) {
           <Link to="/shop" className="header-cta-btn header-cta-btn--shop">
             SHOP
           </Link>
-          <button
-            type="button"
-            className="header-cta-btn header-cta-btn--enquire"
-            onClick={() => (onOpenEnquiry ? onOpenEnquiry() : navigate('/get-in-touch'))}
-          >
+          <Link to="/get-in-touch" className="header-cta-btn header-cta-btn--enquire">
             Enquire Now
-          </button>
+          </Link>
           <Link
             to="/shop/cart"
             className="header-cart-btn"

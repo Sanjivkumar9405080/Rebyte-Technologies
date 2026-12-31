@@ -4,6 +4,25 @@
    Uses the exact design tokens: #0A3042, #184863, #3E765D, #FFFFFF, Montserrat
    ============================================================================ */
 
+.brand-logo__custom-img {
+  height: 46px;
+  width: auto;
+  object-fit: contain;
+}
+
+.demo-disclaimer-line {
+  font-size: 11.5px;
+  color: #64748b;
+  font-style: italic;
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto;
+}
+.demo-disclaimer-line--light {
+  color: rgba(255, 255, 255, 0.72);
+  margin-top: 20px;
+}
+
 /* Header additions for split Link+caret dropdown & Cart icon */
 .desktop-nav__caret-btn {
   display: inline-flex;

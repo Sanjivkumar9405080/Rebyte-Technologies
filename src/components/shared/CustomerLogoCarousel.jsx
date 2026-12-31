@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { customerLogos } from '../../data/extraData';
+import { siteConfig } from '../../config/siteConfig';
 
 export function CustomerLogoCarousel() {
   const [offset, setOffset] = useState(0);
@@ -38,7 +39,7 @@ export function CustomerLogoCarousel() {
       <div className="customer-logos__accent-bar" aria-hidden="true" />
       <div className="container customer-logos__content">
         <h2 className="customer-logos__title">
-          Join our <strong>4,000+ happy</strong> customers
+          Join our <strong>{siteConfig.stats.customersServed} happy</strong> customers
         </h2>
 
         <div className="customer-logos__rail">

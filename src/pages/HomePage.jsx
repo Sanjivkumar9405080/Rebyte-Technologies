@@ -176,7 +176,7 @@ export function HomePage() {
       {/* 4. Our Mission Banner */}
       <section
         className="mission-banner"
-        style={{ backgroundImage: "url('/images/hero-bg.png')" }}
+        style={{ backgroundImage: "url('/images/warehouse-itad.jpg')" }}
       >
         <div className="mission-banner__overlay" aria-hidden="true" />
         <div className="container-narrow mission-banner__content">
@@ -209,7 +209,7 @@ export function HomePage() {
               to="/sustainability-reporting"
               className="bento-card bento-card--wide bento-card--green"
             >
-              <img src="/images/news-gdsa.png" alt="Sustainability reporting" className="bento-card__bg" />
+              <img src="/images/sustainability-office.jpg" alt="Sustainability reporting" className="bento-card__bg" loading="lazy" />
               <div className="bento-card__shade" />
               <div className="bento-card__body">
                 <Leaf size={28} />
@@ -219,7 +219,7 @@ export function HomePage() {
             </Link>
 
             <Link to="/data-destruction" className="bento-card bento-card--dark">
-              <img src="/images/why-choose-bg.png" alt="Data destruction" className="bento-card__bg" />
+              <img src="/images/data-destruction.jpg" alt="Data destruction" className="bento-card__bg" loading="lazy" />
               <div className="bento-card__shade" />
               <div className="bento-card__body">
                 <ShieldCheck size={28} />
@@ -229,7 +229,7 @@ export function HomePage() {
             </Link>
 
             <Link to="/it-asset-disposal-itad" className="bento-card bento-card--dark">
-              <img src="/images/what-we-provide-laptop.png" alt="IT asset disposal" className="bento-card__bg" />
+              <img src="/images/ewaste-recycling.jpg" alt="IT asset disposal" className="bento-card__bg" loading="lazy" />
               <div className="bento-card__shade" />
               <div className="bento-card__body">
                 <RefreshCw size={28} />
@@ -239,7 +239,7 @@ export function HomePage() {
             </Link>
 
             <Link to="/data-centre-decommissioning" className="bento-card bento-card--wide bento-card--navy">
-              <img src="/images/home-hero-bg.png" alt="Data centre decommissioning" className="bento-card__bg" />
+              <img src="/images/server-room.jpg" alt="Data centre decommissioning" className="bento-card__bg" loading="lazy" />
               <div className="bento-card__shade" />
               <div className="bento-card__body">
                 <TrendingUp size={28} />
@@ -251,7 +251,7 @@ export function HomePage() {
 
           <div className="bento-bottom-row">
             <Link to="/asset-repairs" className="bento-card bento-card--dark bento-card--sm">
-              <img src="/images/news-refresh.png" alt="IT repairs" className="bento-card__bg" />
+              <img src="/images/repair-engineer.jpg" alt="IT repairs" className="bento-card__bg" loading="lazy" />
               <div className="bento-card__shade" />
               <div className="bento-card__body">
                 <Wrench size={26} />
@@ -261,7 +261,7 @@ export function HomePage() {
             </Link>
 
             <Link to="/it-remarketing" className="bento-card bento-card--dark bento-card--sm">
-              <img src="/images/news-circular.png" alt="IT remarketing" className="bento-card__bg" />
+              <img src="/images/news-circular.png" alt="IT remarketing" className="bento-card__bg" loading="lazy" />
               <div className="bento-card__shade" />
               <div className="bento-card__body">
                 <TrendingUp size={26} />
@@ -271,7 +271,7 @@ export function HomePage() {
             </Link>
 
             <Link to="/refurbished-it-equipment" className="bento-card bento-card--navy bento-card--sm">
-              <img src="/images/cta-office-bg.png" alt="Refurbished IT equipment" className="bento-card__bg" />
+              <img src="/images/cta-office-bg.png" alt="Refurbished IT equipment" className="bento-card__bg" loading="lazy" />
               <div className="bento-card__shade" />
               <div className="bento-card__body bento-card__body--with-cutout">
                 <div>
@@ -283,6 +283,7 @@ export function HomePage() {
                   alt=""
                   className="bento-cutout"
                   aria-hidden="true"
+                  loading="lazy"
                 />
               </div>
             </Link>

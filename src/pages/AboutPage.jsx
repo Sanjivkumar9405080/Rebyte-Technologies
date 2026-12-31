@@ -32,7 +32,7 @@ export function AboutPage() {
       <PageHero
         title="About Us"
         subtitle="The Path to Net Zero starts with Us"
-        backgroundImage="/images/home-hero-bg.png"
+        backgroundImage="/images/services-city-bg.png"
       />
 
       <section className="what-we-provide circuit-bg">

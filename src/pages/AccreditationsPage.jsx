@@ -1,7 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { ShieldCheck } from 'lucide-react';
-import { accreditationsList } from '../data/extraData';
 import { siteConfig } from '../config/siteConfig';
 import { PageHero } from '../components/shared/PageHero';
 import { LatestNewsStrip } from '../components/shared/LatestNewsStrip';
@@ -28,10 +27,15 @@ export function AccreditationsPage() {
               management systems, Microsoft Registered Refurbisher standards, and Environment
               Agency waste licensing.
             </p>
+            {siteConfig.demoNotice?.enabled && (
+              <p className="demo-disclaimer-line" style={{ marginTop: 10 }}>
+                {siteConfig.demoNotice.accreditationsDisclaimer}
+              </p>
+            )}
           </div>
 
           <div className="light-card-grid">
-            {accreditationsList.map((item, idx) => (
+            {siteConfig.accreditations.map((item, idx) => (
               <motion.article
                 key={item.code}
                 className="accreditation-card"

@@ -37,7 +37,7 @@ export function ServicesHubPage() {
       <PageHero
         title="Services"
         subtitle="Explore our complete range of sustainable IT lifecycle services"
-        backgroundImage="/images/home-hero-bg.png"
+        backgroundImage="/images/warehouse-itad.jpg"
       />
 
       <section className="what-we-provide circuit-bg">
@@ -61,8 +61,8 @@ export function ServicesHubPage() {
             <div className="what-we-provide__media">
               <div className="what-we-provide__photo-wrap">
                 <img
-                  src="/images/news-refresh.png"
-                  alt="Remarketing and IT services workshop"
+                  src="/images/ewaste-recycling.jpg"
+                  alt="Electronic recycling and ITAD facility"
                   className="what-we-provide__photo"
                 />
               </div>

@@ -1,5 +1,5 @@
-import React, { useMemo, useState } from 'react';
-import { Link } from 'react-router-dom';
+import React, { useEffect, useMemo, useState } from 'react';
+import { Link, useSearchParams } from 'react-router-dom';
 import {
   Leaf,
   RotateCcw,
@@ -17,13 +17,29 @@ const CONDITIONS = ['Excellent', 'Good', 'Fair'];
 
 export function ShopPage() {
   const { addItem, itemCount } = useCart();
-  const [category, setCategory] = useState('all');
+  const [searchParams, setSearchParams] = useSearchParams();
+  const urlCat = searchParams.get('category') || 'all';
+  const validCat = shopCategories.some((c) => c.id === urlCat) ? urlCat : 'all';
+
+  const [category, setCategory] = useState(validCat);
   const [query, setQuery] = useState('');
   const [availability, setAvailability] = useState('all');
   const [brand, setBrand] = useState('all');
   const [condition, setCondition] = useState('all');
   const [maxPrice, setMaxPrice] = useState(900);
   const [sortBy, setSortBy] = useState('relevance');
+
+  useEffect(() => {
+    setCategory(validCat);
+  }, [validCat]);
+
+  const selectCategory = (catId) => {
+    setCategory(catId);
+    const next = new URLSearchParams(searchParams);
+    if (catId === 'all') next.delete('category');
+    else next.set('category', catId);
+    setSearchParams(next, { replace: true });
+  };
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -51,7 +67,7 @@ export function ShopPage() {
   }, [category, query, availability, brand, condition, maxPrice, sortBy]);
 
   const resetFilters = () => {
-    setCategory('all');
+    selectCategory('all');
     setQuery('');
     setAvailability('all');
     setBrand('all');
@@ -127,7 +143,7 @@ export function ShopPage() {
                   role="tab"
                   aria-selected={category === cat.id}
                   className={`shop-filter-btn ${category === cat.id ? 'is-active' : ''}`}
-                  onClick={() => setCategory(cat.id)}
+                  onClick={() => selectCategory(cat.id)}
                 >
                   {cat.label}
                 </button>

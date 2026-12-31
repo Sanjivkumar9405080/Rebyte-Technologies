@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { BrowserRouter, Route, Routes, useLocation } from 'react-router-dom';
-import { MotionConfig } from 'framer-motion';
+import { MotionConfig, motion } from 'framer-motion';
 import { CartProvider } from './context/CartContext';
 import { Header } from './components/Header';
 import { Footer } from './components/Footer';
@@ -28,24 +28,59 @@ import { ShopCartPage } from './pages/ShopCartPage';
 import { NotFoundPage } from './pages/NotFoundPage';
 import { siteConfig } from './config/siteConfig';
 
+const routeTitles = {
+  '/': 'Sustainable IT Equipment & Managed Services',
+  '/refurbished-it-equipment': 'Refurbished IT Equipment',
+  '/about-us': 'About Us',
+  '/the-team': 'Meet the Team',
+  '/testimonials': 'Customer Testimonials',
+  '/charity-work': 'Charity Work & Digital Inclusion',
+  '/accreditations': 'Accreditations & Compliance',
+  '/faqs': 'Frequently Asked Questions',
+  '/sustainability-reporting': 'Sustainability & Carbon Reporting',
+  '/services': 'Our Services',
+  '/data-destruction': 'Certified Data Destruction',
+  '/it-asset-disposal-itad': 'IT Asset Disposal (ITAD)',
+  '/it-remarketing': 'IT Remarketing',
+  '/asset-repairs': 'IT Repairs',
+  '/data-centre-decommissioning': 'Data Centre Decommissioning',
+  '/press': 'News & Articles',
+  '/get-in-touch': 'Get in Touch',
+  '/book-a-repair': 'Book a Repair',
+  '/shop': 'Shop Refurbished IT Equipment',
+  '/shop/cart': 'Your Shopping Cart',
+  '/terms-and-conditions': 'Terms & Conditions',
+  '/policies': 'Company Policies',
+  '/data-processing-agreement': 'Data Processing Agreement',
+};
+
 function ScrollToTop() {
   const { pathname } = useLocation();
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'instant' });
+    const label =
+      routeTitles[pathname] ||
+      (pathname.startsWith('/press/')
+        ? 'Article'
+        : pathname.startsWith('/shop/product/')
+        ? 'Product Details'
+        : pathname.startsWith('/terms-and-conditions/')
+        ? 'Terms & Conditions'
+        : pathname.startsWith('/policies/')
+        ? 'Company Policy'
+        : 'Page Not Found');
+    document.title = `${label} | ${siteConfig.companyName}`;
   }, [pathname]);
   return null;
 }
 
 function AppShell() {
+  const { pathname } = useLocation();
   const [quoteModal, setQuoteModal] = useState({
     open: false,
     service: 'Refurbished IT Equipment',
     message: '',
   });
-
-  useEffect(() => {
-    document.title = `${siteConfig.companyName} | Sustainable IT Equipment & Services`;
-  }, []);
 
   const openQuoteModal = (
     service = 'Refurbished IT Equipment',
@@ -59,6 +94,13 @@ function AppShell() {
       <ScrollToTop />
       <Header onOpenEnquiry={() => openQuoteModal('Refurbished IT Equipment', '')} />
 
+      <motion.div
+        key={pathname}
+        initial={{ opacity: 0.92, y: 6 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.24, ease: 'easeOut' }}
+        style={{ flex: 1, display: 'flex', flexDirection: 'column' }}
+      >
       <Routes>
         {/* Main Homepage */}
         <Route path="/" element={<HomePage />} />
@@ -140,6 +182,7 @@ function AppShell() {
         {/* Fallback */}
         <Route path="*" element={<NotFoundPage />} />
       </Routes>
+      </motion.div>
 
       <Footer />
       <CartPopover />

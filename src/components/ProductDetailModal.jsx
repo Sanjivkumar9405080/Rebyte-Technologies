@@ -1,6 +1,9 @@
 import React, { useEffect, useState } from 'react';
+import { Link } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
 import {
+  ArrowLeft,
+  ArrowRight,
   Check,
   Cpu,
   HardDrive,
@@ -8,8 +11,14 @@ import {
   Monitor,
   ShieldCheck,
   X,
-  ArrowLeft,
 } from 'lucide-react';
+
+const categoryToShopSlug = {
+  laptops: 'laptops',
+  pcs: 'desktops',
+  monitors: 'monitors',
+  'gaming-pcs': 'gaming-pcs',
+};
 
 export function ProductDetailModal({ category, onClose, onEnquire }) {
   const [selectedModel, setSelectedModel] = useState(null);
@@ -190,13 +199,23 @@ export function ProductDetailModal({ category, onClose, onEnquire }) {
 
                   <div className="model-list-header">
                     <h3>Available Sample Stock ({category.models.length} Featured)</h3>
-                    <button
-                      type="button"
-                      className="secondary-outline-btn"
-                      onClick={handleCategoryEnquiry}
-                    >
-                      Request Bulk Quote
-                    </button>
+                    <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
+                      <Link
+                        to={`/shop?category=${categoryToShopSlug[category.id] || 'all'}`}
+                        className="model-btn-enquire"
+                        style={{ display: 'inline-flex', alignItems: 'center', gap: 5, borderRadius: 8, padding: '8px 14px' }}
+                        onClick={onClose}
+                      >
+                        Browse in Shop <ArrowRight size={14} />
+                      </Link>
+                      <button
+                        type="button"
+                        className="secondary-outline-btn"
+                        onClick={handleCategoryEnquiry}
+                      >
+                        Request Bulk Quote
+                      </button>
+                    </div>
                   </div>
 
                   <div className="model-grid">

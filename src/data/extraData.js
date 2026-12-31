@@ -101,14 +101,14 @@ export const servicePagesData = {
     heroTitle: 'Data Destruction',
     heroSubtitle:
       'We provide secure, fully compliant data destruction services that offer peace of mind, security and sustainability.',
-    heroBg: '/images/why-choose-bg.png',
+    heroBg: '/images/data-destruction.jpg',
     introEyebrow: 'WHAT WE PROVIDE',
     introTitle: 'Our Data Destruction Services',
     introParagraphs: [
       `At ${siteConfig.companyName}, protecting sensitive corporate, healthcare, and public-sector information is non-negotiable. Every hard drive, SSD, tape, and mobile device is tracked by serial number from collection to final sanitisation.`,
       'Our ISO 27001-certified engineers deliver flexible on-site mobile shredding or off-site audited facility erasure, issuing full GDPR-compliant Certificates of Data Destruction for your audit trail.',
     ],
-    introImage: '/images/hero-bg.png',
+    introImage: '/images/why-choose-bg.png',
     badgeType: 'pill',
     whyEyebrow: 'WHY CHOOSE US',
     whyTitle: 'Why Data Destruction Matters',
@@ -157,14 +157,14 @@ export const servicePagesData = {
     eyebrow: 'COMPLIANT & ETHICAL',
     heroTitle: 'ITAD & Recycling',
     heroSubtitle: `Recycle with Confidence with ${siteConfig.companyName}`,
-    heroBg: '/images/services-city-bg.png',
+    heroBg: '/images/ewaste-recycling.jpg',
     introEyebrow: 'WHAT WE PROVIDE',
     introTitle: 'Secure, GDPR & WEEE-Compliant IT Asset Disposal',
     introParagraphs: [
       `Retiring corporate IT doesn’t have to create compliance risk or landfill waste. ${siteConfig.companyName} manages the full collection, asset logging, certified data erasure, remarketing, and responsible downstream recycling of your redundant equipment.`,
-      '80% of our corporate ITAD collections qualify for free collection when retiring 12 or more eligible laptops, PCs, or all-in-one systems, backed by Waste Transfer Notes and full audit certificates.',
+      `${siteConfig.stats.freeItadPercent} of our corporate ITAD collections qualify for free collection when retiring 12 or more eligible laptops, PCs, or all-in-one systems, backed by Waste Transfer Notes and full audit certificates.`,
     ],
-    introImage: '/images/what-we-provide-laptop.png',
+    introImage: '/images/warehouse-itad.jpg',
     badgeType: 'pill',
     whyEyebrow: 'WHY CHOOSE US',
     whyTitle: 'IT Asset Disposal (ITAD)',
@@ -271,7 +271,7 @@ export const servicePagesData = {
     eyebrow: 'REPAIR BEFORE REPLACE',
     heroTitle: 'I.T. Repairs',
     heroSubtitle: 'Fast, reliable repairs to keep your business technology running like new.',
-    heroBg: '/images/cta-office-bg.png',
+    heroBg: '/images/repair-engineer.jpg',
     introEyebrow: 'OUR WORKSHOP',
     introTitle: 'Single-Device & Bulk Corporate IT Repairs',
     introParagraphs: [
@@ -316,14 +316,14 @@ export const servicePagesData = {
     eyebrow: 'ENTERPRISE CLEARANCE',
     heroTitle: 'Data Centre Decommissioning',
     heroSubtitle: 'Secure, Compliant and Efficient Data Centre Decommissioning',
-    heroBg: '/images/home-hero-bg.png',
+    heroBg: '/images/server-room.jpg',
     introEyebrow: 'WHAT WE PROVIDE',
     introTitle: 'Zero-Disruption Enterprise Server Room Clearances',
     introParagraphs: [
       `Decommissioning live or retired data centres requires meticulous engineering discipline, strict health-and-safety RAMS documentation, and airtight chain-of-custody controls. ${siteConfig.companyName} manages complete rack removals nationwide.`,
       'Our specialists coordinate out-of-hours scheduling, server deracking, structured cable removal, certified drive sanitisation, remarketing valuation, and compliant WEEE recycling under one single accountable partner.',
     ],
-    introImage: '/images/why-choose-bg.png',
+    introImage: '/images/home-hero-bg.png',
     badgeType: 'pill',
     stepsHeading: 'The 8 Steps of Data Centre Decommissioning',
     steps: [
@@ -551,7 +551,7 @@ export const newsArticlesFull = [
     date: 'January 19, 2026',
     time: '11:15 am',
     category: 'Compliance',
-    image: '/images/why-choose-bg.png',
+    image: '/images/data-destruction.jpg',
     excerpt:
       'Five essential certifications and audit trail questions every IT manager should verify before handing over retired company laptops or servers.',
     content: [
@@ -566,7 +566,7 @@ export const newsArticlesFull = [
     date: 'December 04, 2025',
     time: '9:30 am',
     category: 'Sustainability',
-    image: '/images/hero-bg.png',
+    image: '/images/sustainability-office.jpg',
     excerpt:
       'Over three-quarters of a business laptop’s lifetime emissions occur during manufacturing. Here is how circular procurement flips the balance sheet.',
     content: [
@@ -581,7 +581,7 @@ export const newsArticlesFull = [
     date: 'November 14, 2025',
     time: '3:05 pm',
     category: 'Enterprise IT',
-    image: '/images/home-hero-bg.png',
+    image: '/images/server-room.jpg',
     excerpt:
       'Planning a server room migration or cabinet clearance? Follow this proven 8-step checklist to safeguard live racks and recover asset value.',
     content: [
@@ -626,7 +626,7 @@ export const newsArticlesFull = [
     date: 'August 18, 2025',
     time: '4:12 pm',
     category: 'IT Maintenance',
-    image: '/images/services-city-bg.png',
+    image: '/images/repair-engineer.jpg',
     excerpt:
       'Before replacing an entire fleet over sluggish boot times, benchmark what an economical NVMe SSD and memory refresh can achieve.',
     content: [

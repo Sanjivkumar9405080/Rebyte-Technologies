@@ -14,7 +14,7 @@ export function BookRepairPage() {
       <PageHero
         title="BOOK A REPAIR"
         subtitle="Fill in the form below with all required details and our engineering team will respond promptly."
-        backgroundImage="/images/news-refresh.png"
+        backgroundImage="/images/repair-engineer.jpg"
       />
 
       <section className="about-contact-strip circuit-bg">

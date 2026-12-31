@@ -13,7 +13,7 @@ export function SustainabilityPage({ onOpenQuote }) {
       <PageHero
         title="Sustainability"
         subtitle="The Path to Net Zero starts with I.T."
-        backgroundImage="/images/news-gdsa.png"
+        backgroundImage="/images/sustainability-office.jpg"
       />
 
       <section className="what-we-provide circuit-bg">
@@ -67,22 +67,27 @@ export function SustainabilityPage({ onOpenQuote }) {
 
           <div className="weee-stats-grid">
             <motion.div className="weee-stat" initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
-              <strong>57M</strong>
+              <strong>{siteConfig.stats.globalEwasteTonnes}</strong>
               <span>Tonnes of global e-waste produced annually worldwide</span>
             </motion.div>
             <motion.div className="weee-stat" initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.06 }}>
-              <strong>120M</strong>
+              <strong>{siteConfig.stats.projectedEwaste2050}</strong>
               <span>Projected annual e-waste tonnes by 2050 without circular IT</span>
             </motion.div>
             <motion.div className="weee-stat" initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.12 }}>
-              <strong>1.5M</strong>
+              <strong>{siteConfig.stats.ukEwasteTonnes}</strong>
               <span>Tonnes of electrical waste generated every year in the UK</span>
             </motion.div>
             <motion.div className="weee-stat" initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.18 }}>
-              <strong>200K+</strong>
+              <strong>{siteConfig.stats.ukBusinessWasteTonnes}</strong>
               <span>Tonnes of UK business electricals improperly disposed yearly</span>
             </motion.div>
           </div>
+          {siteConfig.demoNotice?.enabled && siteConfig.stats.isSampleData && (
+            <p className="demo-disclaimer-line demo-disclaimer-line--light">
+              {siteConfig.demoNotice.statsDisclaimer}
+            </p>
+          )}
         </div>
       </section>
 

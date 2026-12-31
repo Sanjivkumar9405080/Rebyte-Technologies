@@ -135,21 +135,29 @@ export function Footer() {
             <BrandLogo footer onClick={() => navigate('/')} />
             <p className="footer-bio">{siteConfig.description}</p>
             <div className="footer-socials" aria-label="Social Media">
-              {[
-                { type: 'facebook', label: 'Facebook' },
-                { type: 'linkedin', label: 'LinkedIn' },
-                { type: 'email', label: 'Email us' },
-                { type: 'instagram', label: 'Instagram' },
-              ].map((s) => (
-                <Link
-                  key={s.type}
-                  to="/get-in-touch"
-                  className="footer-social-btn"
-                  aria-label={s.label}
-                >
-                  <SocialIcon type={s.type} />
-                </Link>
-              ))}
+              {Object.entries(siteConfig.social).map(([key, item]) =>
+                item.external ? (
+                  <a
+                    key={key}
+                    href={item.url}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="footer-social-btn"
+                    aria-label={item.label}
+                  >
+                    <SocialIcon type={key} />
+                  </a>
+                ) : (
+                  <Link
+                    key={key}
+                    to={item.url}
+                    className="footer-social-btn"
+                    aria-label={item.label}
+                  >
+                    <SocialIcon type={key} />
+                  </Link>
+                )
+              )}
             </div>
           </div>
 
